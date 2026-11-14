@@ -4,5 +4,5 @@
 * Like above one way of doing it is to state the number of hours of a day that
 * each period represents (sums up to 24).                                     
 * Alternatively it can be stated in percentage (summing up to 100).           
- WEIGHT_T(TTT)=1;                                                             
+ WEIGHT_T(TTT)=3;                                                             
 $ifi %bb3%==yes WEIGHT_T(T)=1;                                                

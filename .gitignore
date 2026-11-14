@@ -1,1 +1,6 @@
 **/*.~*
+
+# --- Balmorel_IA additions ---
+# Weather-year timeseries of the scenarios: too large for GitHub (up to ~220 MB per file).
+# They are created with the weather-year module, see scenarios/README.md.
+scenarios/**/*VAR_T.inc

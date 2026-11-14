@@ -34,7 +34,7 @@ NORTH_MACEDONIA
 BOSNIA_AND_HERZEGOVINA                       
 SERBIA                                       
 *TURKEY                                       
-MALTA                                        
-CYPRUS
+*MALTA                                        
+*CYPRUS
                                 
 /;                                           
