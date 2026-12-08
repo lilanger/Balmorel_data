@@ -416,7 +416,8 @@ $offtext
 *   2040-2050           263.08           86.15            450.77          120.00          large pipes (48", 80 bar, 13 GW)
 * The decline after 2030 is the assumed change from medium to large pipelines, not a cost reduction of the technology.
 * The earlier comment "EUR2015 per km per MW 400 Source DEA" referred to an older DEA-based dataset and did not apply.
-* EHB 2020-2022 states no price year; the EHB Implementation Roadmap (Nov 2023, section 3.2) treats these costs as
-* "2019 EHB assumptions" before inflation. They are therefore taken as EUR2019 and converted to EUR2012 with
-* 1.003 (euro area HICP 2020/2019) x 0.94162 (EUR2020 -> EUR2012, as for the DEA technology costs) = 0.944445.
-XH2INVCOST(YYY,IRRRE,IRRRI) = 0.944445 * XH2INVCOST(YYY,IRRRE,IRRRI);
+* EHB 2020-2022 states no price year. As in Balmorel_data PR #51 the costs are taken as EUR2020 and converted to
+* EUR2016 with 0.943974 (EU HICP 2016/2020, PR #51), then / 1.022 to EUR2012 (input money with OMONEY = 1.022):
+* 0.943974 / 1.022 = 0.923654, so that the EUR2016 output equals the upstream EUR2016 values. (The EHB Implementation
+* Roadmap, Nov 2023, section 3.2, calls them "2019 EHB assumptions"; read as EUR2019 they would be about 0.7 % higher.)
+XH2INVCOST(YYY,IRRRE,IRRRI) = 0.923654 * XH2INVCOST(YYY,IRRRE,IRRRI);
